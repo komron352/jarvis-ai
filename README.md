@@ -1,33 +1,31 @@
 # JARVIS AI
 
-Personal AI Voice Assistant for Android and iOS.
+A personal AI voice assistant built with Expo and React Native.
 
 ## Current status
-The first Expo + React Native + TypeScript prototype is in place. It includes a dark JARVIS-style home screen and a local demo chat.
 
-**Important:** The chat is not connected to an AI model yet. Voice input, spoken replies, accounts, persistent memory, and Android device actions are planned for later phases.
+- Expo SDK 58 / React Native 0.88
+- Android package: `com.komron352.jarvisai`
+- First release UI is a demo chat interface. It does not yet connect to an AI provider or implement voice input/output.
 
-## Run the project
+## Local development
+
 ```bash
 npm install
+npx expo-doctor
 npx expo start
 ```
 
-## Build an Android APK with EAS
+## Android APK
+
+The `preview` EAS Build profile is configured to produce an installable APK:
+
 ```bash
-npm install -g eas-cli
-eas login
-eas build:configure
-eas build --platform android --profile preview
+npx eas-cli@latest build --platform android --profile preview
 ```
 
-## Security
-Never put private AI API keys or Supabase service-role keys in the mobile app. Send AI requests through a secured backend.
+EAS Build requires an Expo account. Check the current plan and build quota before starting a cloud build.
 
-## Roadmap
-1. First interface and demo chat
-2. Secure AI backend and Tajik/Russian/English responses
-3. Speech recognition and text-to-speech
-4. User accounts and memory
-5. Android actions with explicit permissions
-6. Public release
+## AI integration
+
+Before enabling real AI responses, configure a server-side API endpoint. Do not put a private AI provider API key in the mobile app bundle.
