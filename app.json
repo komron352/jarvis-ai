@@ -1,5 +1,17 @@
 {
-  "expo":{"name":"JARVIS AI","slug":"jarvis-ai","version":"1.0.0","orientation":"portrait","userInterfaceStyle":"dark","newArchEnabled":true,
-    "android":{"package":"com.komron352.jarvisai"},
-    "ios":{"bundleIdentifier":"com.komron352.jarvisai","supportsTablet":true}}
+  "expo": {
+    "name": "JARVIS AI",
+    "slug": "jarvis-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.komron352.jarvisai"
+    },
+    "ios": {
+      "bundleIdentifier": "com.komron352.jarvisai",
+      "supportsTablet": true
+    }
+  }
 }
