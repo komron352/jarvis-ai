@@ -6,25 +6,35 @@ A personal AI voice assistant built with Expo and React Native.
 
 - Expo SDK 58 / React Native 0.88
 - Android package: `com.komron352.jarvisai`
-- First release UI is a demo chat interface. It does not yet connect to an AI provider or implement voice input/output.
+- The first release includes a premium chat UI. AI replies and voice input/output still need provider and server configuration.
 
-## Local development
+## Run on Android with Expo Go
+
+Use an Expo Go build that supports SDK 58.
+
+In the GitHub Codespace terminal, run:
 
 ```bash
+git pull origin main
+rm -f package-lock.json
 npm install
 npx expo-doctor
-npx expo start
+npx expo start --tunnel --clear
 ```
 
-## Android APK
+If the terminal asks whether to use another port, enter `Y`. Keep the terminal running. Open the Expo Go app on Android and scan the new QR code. If QR scanning is unreliable, copy the `exp://...` link printed under "Metro waiting on" and use Expo Go's option to enter a URL manually. The phone and Codespace must have working internet access.
 
-The `preview` EAS Build profile is configured to produce an installable APK:
+## Build an installable Android APK
+
+The `preview` EAS Build profile creates an APK.
 
 ```bash
+npx eas-cli@latest login
+npx eas-cli@latest build:configure
 npx eas-cli@latest build --platform android --profile preview
 ```
 
-EAS Build requires an Expo account. Check the current plan and build quota before starting a cloud build.
+Follow the prompts in the terminal. EAS Build requires an Expo account and may require an available build quota. When the cloud build finishes, open the build URL and install the APK on Android.
 
 ## AI integration
 
